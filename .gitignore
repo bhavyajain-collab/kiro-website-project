@@ -1,0 +1,17 @@
+# Firebase generated files
+.firebase/
+firebase-debug*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Mac system files
+.DS_Store
+
+# Build files
+dist/
